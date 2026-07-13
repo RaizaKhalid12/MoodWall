@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # MoodWall
 
 MoodWall is a Windows desktop app that watches the **rhythm** of your typing —
@@ -112,3 +113,6 @@ Nearly everything you'd want to adjust lives at the top of `config.py`:
 evaluation interval, rolling window length, pause/burst/mash thresholds,
 the four frustration-score weights, mood score cutoffs, and the hysteresis
 duration. Nothing requires touching the actual logic in the other modules.
+=======
+# MoodWall
+>>>>>>> b52e1f0a984f378c1b94ca37c9317c4ba1bc4b13
